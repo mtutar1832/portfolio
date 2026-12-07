@@ -18,7 +18,6 @@ imagealt: Table with the states and calculations for R-1234yf
 - P1 and P2 are from the saturation pressures at 5 and 50 C from the R-1234yf temperature table.
 - State 2s is in the saturation dome because s1=1.5987 is less than sg=1.6092kJ/(kg*K) at 50 C
 - T2 was interpolated from the 13 bar row.
-- The discharge enthalpies may use two different reference points, so no % change.
 
 ## Discussion
 
